@@ -1,1 +1,1 @@
-Welcome to the SWE-Projects wiki!
+![](https://github.com/cs373gc-fall-2016/SWEGods/blob/development/static/img/keepcalm.png)
